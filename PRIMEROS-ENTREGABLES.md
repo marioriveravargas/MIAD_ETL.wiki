@@ -71,7 +71,7 @@ De acuerdo con los análisis cualitativos y cuantitativos de las matrices del ar
 
 Dentro del análisis descriptivo estadístico se pueden generar algunas precisiones y observaciones tales como:
 
- 
+ ![](https://github.com/marioriveravargas/MIAD_ETL/blob/main/Imagen%201.png)
 
 Los datos contenidos en el archivo vuelos.csv, tienen 67599 registros con información de los 12 meses correspondientes a los años 2010 a 2013. Describiendo información en 13 columnas acerca de parámetros de vuelos registrados, tales como: Origen, Destino, Tipo de Avión, Tipo de Vuelo, la empresa responsable del vuelo y de acuerdo con el tipo la cantidad de servicios ofrecidos en Sillas, Cargas o pasajeros, entre otros datos. 
 
