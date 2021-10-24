@@ -4,7 +4,7 @@
 
 ## METODOLOGÍAS PARA PROYECTOS DE SOLUCIONES ANALÍTICAS DESCRIPTIVAS
 
-### La metodología que seguirá mi proyecto iniciará con base en una pregunta de negocio (que saldrá de las indicaciones y recomendaciones del equipo docente) asociada a los datos disponibles en la plataforma “Infraestructura Visible” de la Universidad de los Andes. 
+La metodología que seguirá mi proyecto iniciará con base en una pregunta de negocio (que saldrá de las indicaciones y recomendaciones del equipo docente) asociada a los datos disponibles en la plataforma “Infraestructura Visible” de la Universidad de los Andes. 
 
 Una vez esta pregunta se haya planteado y siguiendo el proceso:
 
