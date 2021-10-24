@@ -2,7 +2,7 @@
 
 ## ARQUITECTURA PLANTEADA
 
-## METODOLOGÍAS PARA PROYECTOS DE SOLUCIONES ANALÍTICAS DESCRIPTIVAS
+METODOLOGÍAS PARA PROYECTOS DE SOLUCIONES ANALÍTICAS DESCRIPTIVAS
 
 La metodología que seguirá mi proyecto iniciará con base en una pregunta de negocio (que saldrá de las indicaciones y recomendaciones del equipo docente) asociada a los datos disponibles en la plataforma “Infraestructura Visible” de la Universidad de los Andes. 
 
@@ -60,4 +60,71 @@ Esos pasos contienen a su vez actividades asociadas así:
 Bibliografía:
 
 1.	Linstedt D., Olschimke M. (2015). Building a Scalable Data Warehouse with Data Vault 2.0: Implementation Guide for Microsoft SQL Server 2014. Massachusetts, USA. Elsevier Science, 2016.
+
+
+## PERFILAMIENTO DE FUENTES
+
+
+#1.CONTENIDO DE LAS FUENTES DE DATOS
+
+De acuerdo con los análisis cualitativos y cuantitativos de las matrices del archivo vuelos.csv y aeropuertos.csv del repositorio, a partir del paquete pandas_profiling, se pudo obtener una gran cantidad de información referente al contenido, completitud y correctitud de los datos así como de la caracterización estadística de los datos de los archivos. 
+
+Dentro del análisis descriptivo estadístico se pueden generar algunas precisiones y observaciones tales como:
+
+ 
+
+Los datos contenidos en el archivo vuelos.csv, tienen 67599 registros con información de los 12 meses correspondientes a los años 2010 a 2013. Describiendo información en 13 columnas acerca de parámetros de vuelos registrados, tales como: Origen, Destino, Tipo de Avión, Tipo de Vuelo, la empresa responsable del vuelo y de acuerdo con el tipo la cantidad de servicios ofrecidos en Sillas, Cargas o pasajeros, entre otros datos. 
+
+ 
+
+Por su parte el archivo aeropuertos.csv contenía datos en 33 columnas y para 292 registros en donde describe a partir de información geográfica y técnica del aeródromos, pasando por datos de posición, propietario, siglas IATA, longitud y ancho de la pista, elevación y un dato llamado “pbmo”, así como, nombre, fecha de construcción y cantidad de vuelos que recibe al año, entre otros datos. 
+
+ 
+es posible observar que ambos paquetes cuentan con una gran cantidad de datos por corregir con el fin de mejorar el aspecto “completitud” necesario en el filtrado de las variables. 
+
+Lo anterior se evidencia en la  siguientes imágenes tomadas del Profile Report, donde una vez contrastadas entre los histogramas de frecuencia y los informes del reporte existen 9976 datos incompletos, faltantes o erróneos en campos como vuelos, sillas, pasajeros y tráfico. 
+
+
+ 
+
+ 
+
+Entre tanto para el archivo aeropuertos.csv los datos incompletos, faltantes o erróneos en campos suman 565 en campos como sigla IATA, nombre del propietario, el valor “pbmo”, su resolución de concesión su fecha de vigencia y los números de vuelos de orígen. 
+
+ 
+
+ 
+
+Por otro lado y usando la función describe()y dtypes() de pandas fue posible también observar los tipos de datos contenidos en cada columna con el fin de verificar si es posible su uso directo en modelamiento matemático, encontrando que varias de las columnas contenidas en ambos archivos corresponden a objects que no permiten su uso sin antes un procesamiento para el cambio de tipo para cada caso, ya sea para variables categóricas o discretas, como se observa a continuación:
+
+      
+
+Por tanto será necesario cambiar su tipo con funciones “to_datetime” “to_string” Para que valores NaN sean leídos como tal y no como errores máxime en aplicaciones como PowerBi.
+
+
+#2.	SON COMPLEMENTARIOS LOS ARCHIVOS?
+
+Teniendo en cuenta que las columnas de varios de estos archivos son correspondientes es posible contrastarlas a partir de la función joint que permita relacionarlas en una sola fuente de datos. Estas columnas pueden ser la Sigla IATA ya sea en aeropuerto de origen o de destino, mientras los vuelos sean nacionales. Inclusive el tipo de vuelo y los servicios prestados en valores de sillas, pasajeros o carga en cada caso. 
+
+
+#3.	DESCRIPCIÓN ESTADÍSTICA 
+
+Variables Discretas
+A continuación se relacionan las métricas estadísticas básicas para las variables discretas contenidas en los archivos “vuelos.csv” y “aeropuertos.csv” respectivamente.
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+Variables Categóricas
+
+A continuación se efectúa una retroalimentación de las estadísticas para algunas variables categóricas,  que de cualquier forma pueden ser observadas (completas) en el archivo notebook anexo a este entregable.
+    
 
