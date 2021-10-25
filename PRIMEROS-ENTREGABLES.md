@@ -133,10 +133,13 @@ A continuación se efectúa una retroalimentación de las estadísticas para alg
 #4. COMPLETITUD 
 
 A continuación se efectúa el cálculo de los valores de completitud de las fuentes iniciando con aeropuertos.csv
-![](https://github.com/marioriveravargas/MIAD_ETL/commit/b57bb694aca28db5237c20a962cdb434aeb1130f)
+
+![](https://github.com/marioriveravargas/MIAD_ETL/blob/main/Imagen%2016.png)
 
 Y Finalmente el cálculo de completitud De la Fuente vuelos.csv
+
 ![](https://github.com/marioriveravargas/MIAD_ETL/blob/main/Imagen%2017.png)
+
 El archivo que contiene el notebook de este desarrollo es el siguiente:
 
 https://github.com/marioriveravargas/MIAD_ETL/blob/main/perfilamiento_datos.ipynb
