@@ -39,17 +39,25 @@ Sin necesidad de materializar lo proyectado, ya es posible definir conceptualmen
 •	Procesamiento ETL (modelos, métodos de transformación, modos de integración-comparación y relación)
 •	Almacenamiento (método, estructura, volumen)
 
+
 ![](https://github.com/marioriveravargas/MIAD_ETL/blob/main/Imagen%2021.png)
+
+
 Así como los Outputs: 
 
 •	Inicialmente para el objetivo piloto (prioritario arriba definido) y luego escalable a los demás objetivos o “Cubes” o “Marts” requeridos. 
 •	Incluyendo los formatos y métodos de visualización y “Storytelling”.
 
+
 ![](https://github.com/marioriveravargas/MIAD_ETL/blob/main/Imagen%2022.png)
+
+
 Una vez definidos conceptualmente los componentes del DWH, se procedería con la ejecución. 
 siguiendo los 5 pasos recomendados por Linstedt & Olschimke (2015):
 
+
 ![](https://github.com/marioriveravargas/MIAD_ETL/blob/main/Imagen%2023.png)
+
 
 Esos pasos contienen a su vez actividades asociadas así:
 
