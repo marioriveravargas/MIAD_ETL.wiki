@@ -75,7 +75,7 @@ Dentro del análisis descriptivo estadístico se pueden generar algunas precisio
 
 Los datos contenidos en el archivo vuelos.csv, tienen 67599 registros con información de los 12 meses correspondientes a los años 2010 a 2013. Describiendo información en 13 columnas acerca de parámetros de vuelos registrados, tales como: Origen, Destino, Tipo de Avión, Tipo de Vuelo, la empresa responsable del vuelo y de acuerdo con el tipo la cantidad de servicios ofrecidos en Sillas, Cargas o pasajeros, entre otros datos. 
 
- 
+![](https://github.com/marioriveravargas/MIAD_ETL/blob/main/Imagen%202.png)
 
 Por su parte el archivo aeropuertos.csv contenía datos en 33 columnas y para 292 registros en donde describe a partir de información geográfica y técnica del aeródromos, pasando por datos de posición, propietario, siglas IATA, longitud y ancho de la pista, elevación y un dato llamado “pbmo”, así como, nombre, fecha de construcción y cantidad de vuelos que recibe al año, entre otros datos. 
 
