@@ -155,3 +155,6 @@ Y Finalmente el cálculo de completitud De la Fuente vuelos.csv
 El archivo que contiene el notebook de este desarrollo es el siguiente:
 
 https://github.com/marioriveravargas/MIAD_ETL/blob/main/perfilamiento_datos.ipynb
+
+#5. TABLEROS DE CONTROL
+
