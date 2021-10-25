@@ -79,10 +79,12 @@ Los datos contenidos en el archivo vuelos.csv, tienen 67599 registros con inform
 
 Por su parte el archivo aeropuertos.csv contenía datos en 33 columnas y para 292 registros en donde describe a partir de información geográfica y técnica del aeródromos, pasando por datos de posición, propietario, siglas IATA, longitud y ancho de la pista, elevación y un dato llamado “pbmo”, así como, nombre, fecha de construcción y cantidad de vuelos que recibe al año, entre otros datos. 
 
- 
+ ![](https://github.com/marioriveravargas/MIAD_ETL/blob/main/Imagen%203.png)
+
 es posible observar que ambos paquetes cuentan con una gran cantidad de datos por corregir con el fin de mejorar el aspecto “completitud” necesario en el filtrado de las variables. 
 
 Lo anterior se evidencia en la  siguientes imágenes tomadas del Profile Report, donde una vez contrastadas entre los histogramas de frecuencia y los informes del reporte existen 9976 datos incompletos, faltantes o erróneos en campos como vuelos, sillas, pasajeros y tráfico. 
+
 
 
  
