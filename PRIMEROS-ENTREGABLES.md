@@ -161,3 +161,8 @@ https://github.com/marioriveravargas/MIAD_ETL/blob/main/perfilamiento_datos.ipyn
 El siguiente es el cumplimiento del segundo entregable de la semana No.2 consistente en el tablero de control en PowerBI. 
 
 https://github.com/marioriveravargas/MIAD_ETL/blob/main/Tablero1.pbix
+
+
+# Video explicativo del tablero de control
+
+https://www.youtube.com/watch?v=6ZE6ZEXi_AQ
