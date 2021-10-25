@@ -131,9 +131,7 @@ A continuación se efectúa una retroalimentación de las estadísticas para alg
 ![](https://github.com/marioriveravargas/MIAD_ETL/blob/main/Imagen%2015.png)
 
 #4. COMPLETITUD 
-
-![](https://github.com/marioriveravargas/MIAD_ETL/blob/main/Imagen%2016.png)
-![](https://github.com/marioriveravargas/MIAD_ETL/blob/main/Imagen%2017.png)
+![](https://github.com/marioriveravargas/MIAD_ETL/commit/b57bb694aca28db5237c20a962cdb434aeb1130f)
 
 El archivo que contiene el notebook de este desarrollo es el siguiente:
 
