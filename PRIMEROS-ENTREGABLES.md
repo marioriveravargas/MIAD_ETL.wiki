@@ -86,19 +86,20 @@ es posible observar que ambos paquetes cuentan con una gran cantidad de datos po
 Lo anterior se evidencia en la  siguientes imágenes tomadas del Profile Report, donde una vez contrastadas entre los histogramas de frecuencia y los informes del reporte existen 9976 datos incompletos, faltantes o erróneos en campos como vuelos, sillas, pasajeros y tráfico. 
 
 
-
- 
-
- 
+![](https://github.com/marioriveravargas/MIAD_ETL/blob/main/Imagen%204.png)
+![](https://github.com/marioriveravargas/MIAD_ETL/blob/main/Imagen%205.png)
 
 Entre tanto para el archivo aeropuertos.csv los datos incompletos, faltantes o erróneos en campos suman 565 en campos como sigla IATA, nombre del propietario, el valor “pbmo”, su resolución de concesión su fecha de vigencia y los números de vuelos de orígen. 
 
  
+![](https://github.com/marioriveravargas/MIAD_ETL/blob/main/Imagen%206.png)
+![](https://github.com/marioriveravargas/MIAD_ETL/blob/main/Imagen%207.png)
 
- 
 
 Por otro lado y usando la función describe()y dtypes() de pandas fue posible también observar los tipos de datos contenidos en cada columna con el fin de verificar si es posible su uso directo en modelamiento matemático, encontrando que varias de las columnas contenidas en ambos archivos corresponden a objects que no permiten su uso sin antes un procesamiento para el cambio de tipo para cada caso, ya sea para variables categóricas o discretas, como se observa a continuación:
 
+![](https://github.com/marioriveravargas/MIAD_ETL/blob/main/Imagen%208.png)
+![](https://github.com/marioriveravargas/MIAD_ETL/blob/main/Imagen%209.png)
       
 
 Por tanto será necesario cambiar su tipo con funciones “to_datetime” “to_string” Para que valores NaN sean leídos como tal y no como errores máxime en aplicaciones como PowerBi.
@@ -115,14 +116,8 @@ Variables Discretas
 A continuación se relacionan las métricas estadísticas básicas para las variables discretas contenidas en los archivos “vuelos.csv” y “aeropuertos.csv” respectivamente.
  
 
- 
-
-
-
-
-
-
-
+![](https://github.com/marioriveravargas/MIAD_ETL/blob/main/Imagen%2010.png)
+![](https://github.com/marioriveravargas/MIAD_ETL/blob/main/Imagen%2011.png)
 
 
 Variables Categóricas
@@ -130,3 +125,7 @@ Variables Categóricas
 A continuación se efectúa una retroalimentación de las estadísticas para algunas variables categóricas,  que de cualquier forma pueden ser observadas (completas) en el archivo notebook anexo a este entregable.
     
 
+![](https://github.com/marioriveravargas/MIAD_ETL/blob/main/Imagen%2012.png)
+![](https://github.com/marioriveravargas/MIAD_ETL/blob/main/Imagen%2013.png)
+![](https://github.com/marioriveravargas/MIAD_ETL/blob/main/Imagen%2014.png)
+![](https://github.com/marioriveravargas/MIAD_ETL/blob/main/Imagen%2015.png)
